@@ -26,3 +26,6 @@ Before publishing:
 - Review the service descriptions and edit them to match the actual services you provide.
 - Keep the video files in assets/ with their exact filenames.
 - Autoplay is muted; some browsers may wait until the page is visible or loaded.
+
+UPDATED CONTACT DETAILS: 13/1A, SMART TOWER, TURAG HOUSING, DHAKA UDDYAN, DHAKA | 01710944544 | sdm711archive@gmail.com | https://www.facebook.com/SDM.711.GC
+ALL VISIBLE WEBSITE TEXT IS DISPLAYED IN UPPERCASE.
