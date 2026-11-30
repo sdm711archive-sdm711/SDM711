@@ -1,31 +1,23 @@
-SDM 711 MULTI-PAGE WEBSITE PROTOTYPE
+SDM 711 WEBSITE — FIREBASE GOOGLE SIGN-IN UPDATE
 
-Included:
-- index.html (main homepage with your 3 uploaded videos)
-- surzen.html (SURZEN / Sound Station page)
-- design.html (DE-SIGN / Architecture page)
-- motion.html (MOTION / Management page)
-- style.css (shared responsive styling)
-- assets/SURZEN.mp4
-- assets/DE-SIGN.mp4
-- assets/MOTION.mp4
+UPLOAD THE CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR EXISTING GITHUB REPOSITORY.
+KEEP THE ASSETS FOLDER AND ITS THREE ORIGINAL MP4 FILES.
 
-Preview:
-Open index.html in a browser. Keep all files and the assets folder together.
+GOOGLE SIGN-IN:
+1. FIREBASE CONSOLE > AUTHENTICATION > SIGN-IN METHOD: GOOGLE MUST BE ENABLED.
+2. FIREBASE CONSOLE > AUTHENTICATION > SETTINGS > AUTHORISED DOMAINS:
+   ADD sdm711archive-sdm711.github.io
+3. DEPLOY THE WEBSITE TO GITHUB PAGES.
+4. OPEN THE HOME PAGE AND TEST MEETING APPOINTMENT > SIGN IN WITH GOOGLE.
 
-Free publishing:
-1. Create a GitHub repository.
-2. Upload all files and the assets folder.
-3. Go to Settings > Pages.
-4. Choose Deploy from a branch, branch main, folder / (root).
-5. Use the free GitHub Pages address.
-6. To use www.sdm711.com, purchase the .com domain and connect it in GitHub Pages settings. The domain itself is not free.
+APPOINTMENT FLOW:
+AFTER GOOGLE SIGN-IN, THE USER CAN FILL THE APPOINTMENT FORM.
+SUBMITTING THE FORM OPENS THE USER'S DEFAULT EMAIL APP WITH THE DETAILS ADDRESSED TO sdm711archive@gmail.com.
+THE USER MUST REVIEW AND SEND THE EMAIL. THIS STATIC WEBSITE DOES NOT SAVE APPOINTMENTS TO A DATABASE.
 
-Before publishing:
-- Replace hello@sdm711.com with your real contact email.
-- Review the service descriptions and edit them to match the actual services you provide.
-- Keep the video files in assets/ with their exact filenames.
-- Autoplay is muted; some browsers may wait until the page is visible or loaded.
+PROJECT GALLERY:
+PROJECT MEDIA ARE PLACEHOLDERS BECAUSE NO PROJECT PHOTOS OR VIDEOS WERE INCLUDED IN THE UPLOADED ZIP.
+ADD YOUR PROJECT MEDIA LATER TO THE ASSETS FOLDER AND UPDATE THE PROJECT CARDS.
 
-UPDATED CONTACT DETAILS: 13/1A, SMART TOWER, TURAG HOUSING, DHAKA UDDYAN, DHAKA | 01710944544 | sdm711archive@gmail.com | https://www.facebook.com/SDM.711.GC
-ALL VISIBLE WEBSITE TEXT IS DISPLAYED IN UPPERCASE.
+IMPORTANT:
+DO NOT SHARE FIREBASE SERVICE ACCOUNT PRIVATE KEYS. THE WEB APP CONFIGURATION IS INCLUDED IN firebase-auth.js.
