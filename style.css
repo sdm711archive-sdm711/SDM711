@@ -20,3 +20,36 @@ footer{padding:32px 5vw;display:flex;justify-content:space-between;gap:20px;flex
 @media(max-width:900px){.division-layout{grid-template-columns:1fr}.division-info{position:static}.division-video{max-height:360px}}
 @media(max-width:700px){header{height:auto;min-height:66px;padding:15px 18px;gap:14px;flex-wrap:wrap}nav{gap:13px}nav a{font-size:8px}.brand small{display:none}.hero{padding:65px 18px 50px}.wrap{padding:0 16px 65px}.cards{grid-template-columns:1fr}.panel{height:440px}.head h2{font-size:30px}.about,.team{padding:60px 22px}.pagehero{padding:65px 22px;min-height:350px}.services,.contact-grid,.project-grid{grid-template-columns:1fr}.contact-details,.ongoing,.appointment{padding:55px 22px}.division-layout{padding:40px 18px 60px}.form-row{grid-template-columns:1fr}footer{padding:28px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.panel video{transition:none}}
+
+
+/* SDM 711 polish: accessibility, responsive navigation and motion preferences */
+:root{color-scheme:dark;scroll-padding-top:88px}
+body{min-width:320px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(9,9,9,.94);border-bottom-color:rgba(255,255,255,.12)}
+nav a, .topcontact, .btn, .filter, .text-button{transition:color .2s ease,background-color .2s ease,border-color .2s ease,opacity .2s ease}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #f5f5f3;outline-offset:4px}
+::selection{background:#f5f5f3;color:#090909}
+.skip-link{position:fixed;z-index:20;top:10px;left:10px;padding:12px 16px;background:#f5f5f3;color:#090909;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+.panel{border:1px solid rgba(255,255,255,.08)}
+.panelcontent{z-index:1}
+.panel video{filter:brightness(.78)}
+.panel:hover video{filter:brightness(.92)}
+.project-card{transition:border-color .2s ease,transform .2s ease}
+.project-card:hover{border-color:#777;transform:translateY(-3px)}
+.service,.contact-item,.auth-card{border-color:rgba(255,255,255,.16)}
+#appointment-form input,#appointment-form select,#appointment-form textarea{border-radius:0}
+#appointment-form button:disabled{opacity:.55;cursor:wait}
+footer{border-top:1px solid rgba(255,255,255,.12)}
+@media(max-width:700px){
+ header{position:relative;align-items:flex-start}
+ nav{width:100%;order:3;justify-content:space-between;gap:8px;padding-top:5px}
+ header .topcontact{margin-left:auto;padding-top:5px}
+ .division-info h1{overflow-wrap:anywhere}
+ .filters{gap:6px}
+ .filter{padding:10px}
+}
+@media(hover:none){.panel:hover video{transform:none;filter:brightness(.78)}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
